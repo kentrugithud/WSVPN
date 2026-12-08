@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+_build/
+build/
+dist/
+*.spec
+*.exe
+tun2socks.exe
+wintun.dll
+config.json
+*.log

@@ -1,0 +1,4 @@
+pystray
+pillow>=10
+websockets>=13,<14
+certifi
